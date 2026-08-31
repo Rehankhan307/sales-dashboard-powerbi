@@ -22,11 +22,6 @@ This dashboard provides a consolidated view of sales data to help identify trend
 ## 📂 Data Source
 Sample sales dataset in Excel/CSV format containing fields such as sales figures, region, product category, and date — cleaned and modeled in Power BI before visualization.
 
-## 🖼️ Screenshots
-
-
-![Dashboard Screenshot 1](screenshots/dashboard-overview.png)
-![Dashboard Screenshot 2](screenshots/region-wise-sales.png)
 
 ## 🚀 How to View
 1. Click the [live dashboard link](https://app.powerbi.com/view?r=eyJrIjoiNDgyOGM2MjctYmJiNi00ZGJjLThhZWItYjhlMjI2MWQwNWJkIiwidCI6ImRjYjRkMzc0LTE3OGMtNGRiYy04M2U1LTA3Zjk2NmUzMWQyNyJ9) above
