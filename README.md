@@ -23,7 +23,7 @@ This dashboard provides a consolidated view of sales data to help identify trend
 Sample sales dataset in Excel/CSV format containing fields such as sales figures, region, product category, and date — cleaned and modeled in Power BI before visualization.
 
 ## 🖼️ Screenshots
-> Add 2–3 screenshots of your dashboard here (see steps below)
+
 
 ![Dashboard Screenshot 1](screenshots/dashboard-overview.png)
 ![Dashboard Screenshot 2](screenshots/region-wise-sales.png)
